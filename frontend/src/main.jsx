@@ -6,7 +6,7 @@ import { BrowserRouter } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import { AuthProvider } from './context/authContext.jsx';
 
-axios.defaults.baseURL = process.env.BACKEND_BASE_URL;
+axios.defaults.baseURL = 'https://blockchain-based-certificate-iuex.onrender.com';
 axios.defaults.withCredentials = true;
 
 createRoot(document.getElementById('root')).render(

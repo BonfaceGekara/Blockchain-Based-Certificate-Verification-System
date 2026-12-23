@@ -14,6 +14,7 @@ dotenv.config();
 const app = express();
 
 app.use(cors({
+    origin: 'https://blockchain-based-certificate-verifi-tau.vercel.app',
     credentials: true
 }));
 app.use(cookieParser());
